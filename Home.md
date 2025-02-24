@@ -7,3 +7,5 @@
 [[Class Activity 3.1 DNS Enumeration]]
 
 [[Lab 5.1 - Password Guessing]]
+
+[[Activity 6.1 - Password Cracking]]
