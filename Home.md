@@ -9,3 +9,5 @@
 [[Lab 5.1 - Password Guessing]]
 
 [[Activity 6.1 - Password Cracking]]
+
+[[Lab 7.1 - Exploiting Pippin]]
